@@ -1,0 +1,218 @@
+[
+  {
+    "id": "deal-001-2026-12-17",
+    "title": "The Thursday Murder Club",
+    "link": "https://example.com/bookdrop/deal-001-2026-12-17",
+    "description": "Dummy BookDrop test deal for The Thursday Murder Club.",
+    "price": 0.99,
+    "image_link": "https://placehold.co/240x360/png?text=The%20Thursday%20Murder%20Club",
+    "categories": [
+      "BookDrop"
+    ],
+    "record_type": "deal",
+    "mailing_date": "2026-12-17",
+    "genre_code": "crime",
+    "author": "Richard Osman",
+    "promo_price_gbp": 0.99,
+    "original_price_gbp": 8.99,
+    "deal_ids": "n/a"
+  },
+  {
+    "id": "deal-002-2026-12-17",
+    "title": "The Murder of Roger Ackroyd",
+    "link": "https://example.com/bookdrop/deal-002-2026-12-17",
+    "description": "Dummy BookDrop test deal for The Murder of Roger Ackroyd.",
+    "price": 1.99,
+    "image_link": "https://placehold.co/240x360/png?text=The%20Murder%20of%20Roger%20Ackroyd",
+    "categories": [
+      "BookDrop"
+    ],
+    "record_type": "deal",
+    "mailing_date": "2026-12-17",
+    "genre_code": "crime",
+    "author": "Agatha Christie",
+    "promo_price_gbp": 1.99,
+    "original_price_gbp": 7.99,
+    "deal_ids": "n/a"
+  },
+  {
+    "id": "deal-003-2026-12-17",
+    "title": "Pride and Prejudice",
+    "link": "https://example.com/bookdrop/deal-003-2026-12-17",
+    "description": "Dummy BookDrop test deal for Pride and Prejudice.",
+    "price": 0.99,
+    "image_link": "https://placehold.co/240x360/png?text=Pride%20and%20Prejudice",
+    "categories": [
+      "BookDrop"
+    ],
+    "record_type": "deal",
+    "mailing_date": "2026-12-17",
+    "genre_code": "romance",
+    "author": "Jane Austen",
+    "promo_price_gbp": 0.99,
+    "original_price_gbp": 5.99,
+    "deal_ids": "n/a"
+  },
+  {
+    "id": "deal-004-2026-12-17",
+    "title": "The Hobbit",
+    "link": "https://example.com/bookdrop/deal-004-2026-12-17",
+    "description": "Dummy BookDrop test deal for The Hobbit.",
+    "price": 2.99,
+    "image_link": "https://placehold.co/240x360/png?text=The%20Hobbit",
+    "categories": [
+      "BookDrop"
+    ],
+    "record_type": "deal",
+    "mailing_date": "2026-12-17",
+    "genre_code": "fantasy",
+    "author": "J. R. R. Tolkien",
+    "promo_price_gbp": 2.99,
+    "original_price_gbp": 8.99,
+    "deal_ids": "n/a"
+  },
+  {
+    "id": "deal-005-2026-12-17",
+    "title": "The Martian",
+    "link": "https://example.com/bookdrop/deal-005-2026-12-17",
+    "description": "Dummy BookDrop test deal for The Martian.",
+    "price": 1.99,
+    "image_link": "https://placehold.co/240x360/png?text=The%20Martian",
+    "categories": [
+      "BookDrop"
+    ],
+    "record_type": "deal",
+    "mailing_date": "2026-12-17",
+    "genre_code": "science-fiction",
+    "author": "Andy Weir",
+    "promo_price_gbp": 1.99,
+    "original_price_gbp": 8.99,
+    "deal_ids": "n/a"
+  },
+  {
+    "id": "deal-006-2026-12-18",
+    "title": "The Big Sleep",
+    "link": "https://example.com/bookdrop/deal-006-2026-12-18",
+    "description": "Dummy BookDrop test deal for The Big Sleep.",
+    "price": 1.99,
+    "image_link": "https://placehold.co/240x360/png?text=The%20Big%20Sleep",
+    "categories": [
+      "BookDrop"
+    ],
+    "record_type": "deal",
+    "mailing_date": "2026-12-18",
+    "genre_code": "crime",
+    "author": "Raymond Chandler",
+    "promo_price_gbp": 1.99,
+    "original_price_gbp": 8.99,
+    "deal_ids": "n/a"
+  },
+  {
+    "id": "deal-007-2026-12-18",
+    "title": "Persuasion",
+    "link": "https://example.com/bookdrop/deal-007-2026-12-18",
+    "description": "Dummy BookDrop test deal for Persuasion.",
+    "price": 0.99,
+    "image_link": "https://placehold.co/240x360/png?text=Persuasion",
+    "categories": [
+      "BookDrop"
+    ],
+    "record_type": "deal",
+    "mailing_date": "2026-12-18",
+    "genre_code": "romance",
+    "author": "Jane Austen",
+    "promo_price_gbp": 0.99,
+    "original_price_gbp": 5.99,
+    "deal_ids": "n/a"
+  },
+  {
+    "id": "deal-008-2026-12-18",
+    "title": "Good Omens",
+    "link": "https://example.com/bookdrop/deal-008-2026-12-18",
+    "description": "Dummy BookDrop test deal for Good Omens.",
+    "price": 2.99,
+    "image_link": "https://placehold.co/240x360/png?text=Good%20Omens",
+    "categories": [
+      "BookDrop"
+    ],
+    "record_type": "deal",
+    "mailing_date": "2026-12-18",
+    "genre_code": "fantasy",
+    "author": "Terry Pratchett and Neil Gaiman",
+    "promo_price_gbp": 2.99,
+    "original_price_gbp": 9.99,
+    "deal_ids": "n/a"
+  },
+  {
+    "id": "deal-009-2026-12-18",
+    "title": "Dune",
+    "link": "https://example.com/bookdrop/deal-009-2026-12-18",
+    "description": "Dummy BookDrop test deal for Dune.",
+    "price": 2.99,
+    "image_link": "https://placehold.co/240x360/png?text=Dune",
+    "categories": [
+      "BookDrop"
+    ],
+    "record_type": "deal",
+    "mailing_date": "2026-12-18",
+    "genre_code": "science-fiction",
+    "author": "Frank Herbert",
+    "promo_price_gbp": 2.99,
+    "original_price_gbp": 9.99,
+    "deal_ids": "n/a"
+  },
+  {
+    "id": "deal-010-2026-12-18",
+    "title": "Wolf Hall",
+    "link": "https://example.com/bookdrop/deal-010-2026-12-18",
+    "description": "Dummy BookDrop test deal for Wolf Hall.",
+    "price": 1.99,
+    "image_link": "https://placehold.co/240x360/png?text=Wolf%20Hall",
+    "categories": [
+      "BookDrop"
+    ],
+    "record_type": "deal",
+    "mailing_date": "2026-12-18",
+    "genre_code": "historical-fiction",
+    "author": "Hilary Mantel",
+    "promo_price_gbp": 1.99,
+    "original_price_gbp": 9.99,
+    "deal_ids": "n/a"
+  },
+  {
+    "id": "bookdrop-2026-12-17",
+    "title": "BookDrop daily index | 2026-12-17",
+    "link": "https://example.com/bookdrop/bookdrop-2026-12-17",
+    "description": "Test index record. Used for catalog lookup only; do not render as a book.",
+    "price": 0,
+    "image_link": "https://placehold.co/240x360/png?text=BookDrop%20index",
+    "categories": [
+      "BookDrop Index"
+    ],
+    "record_type": "index",
+    "mailing_date": "2026-12-17",
+    "genre_code": "n/a",
+    "author": "n/a",
+    "promo_price_gbp": 0,
+    "original_price_gbp": 0,
+    "deal_ids": "deal-001-2026-12-17,deal-002-2026-12-17,deal-003-2026-12-17,deal-004-2026-12-17,deal-005-2026-12-17"
+  },
+  {
+    "id": "bookdrop-2026-12-18",
+    "title": "BookDrop daily index | 2026-12-18",
+    "link": "https://example.com/bookdrop/bookdrop-2026-12-18",
+    "description": "Test index record. Used for catalog lookup only; do not render as a book.",
+    "price": 0,
+    "image_link": "https://placehold.co/240x360/png?text=BookDrop%20index",
+    "categories": [
+      "BookDrop Index"
+    ],
+    "record_type": "index",
+    "mailing_date": "2026-12-18",
+    "genre_code": "n/a",
+    "author": "n/a",
+    "promo_price_gbp": 0,
+    "original_price_gbp": 0,
+    "deal_ids": "deal-006-2026-12-18,deal-007-2026-12-18,deal-008-2026-12-18,deal-009-2026-12-18,deal-010-2026-12-18"
+  }
+]
